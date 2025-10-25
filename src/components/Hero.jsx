@@ -69,10 +69,10 @@ const Hero = () => {
       <div className="hero-container">
         <div className="hero-content">
           <h1 ref={titleRef} className="hero-title">
-            Hi, I'm <span className="gradient-text">John Doe</span>
+            Hi, I'm <span className="gradient-text">Qiageng Berke Jaisyurohman</span>
           </h1>
           <h2 ref={subtitleRef} className="hero-subtitle">
-            Full Stack Developer & UI/UX Designer
+            Full Stack Developer
           </h2>
           <p ref={descRef} className="hero-description">
             I craft beautiful digital experiences with clean code and stunning designs.
@@ -88,7 +88,7 @@ const Hero = () => {
           </div>
           <div ref={socialRef} className="hero-social">
             <a
-              href="https://github.com"
+                          href="https://github.com/syberke"
               target="_blank"
               rel="noopener noreferrer"
               className="social-link"
@@ -96,14 +96,14 @@ const Hero = () => {
               <Github size={24} />
             </a>
             <a
-              href="https://linkedin.com"
+                          href="https://www.linkedin.com/in/qiageng-berke-jaisyurrohman-b79080333/"
               target="_blank"
               rel="noopener noreferrer"
               className="social-link"
             >
               <Linkedin size={24} />
             </a>
-            <a href="mailto:johndoe@example.com" className="social-link">
+            <a href="qiageng.berke31@smk.belajar.id" className="social-link">
               <Mail size={24} />
             </a>
           </div>

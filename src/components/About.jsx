@@ -78,7 +78,7 @@ const About = () => {
       <div className="about-container">
         <h2 className="about-title section-title">About Me</h2>
         <p className="about-text">
-          I'm a passionate developer with 5+ years of experience in building web applications.
+          I'm a passionate developer with 3+ years of experience in building web applications.
           I specialize in creating responsive, user-friendly interfaces and robust backend systems.
           My goal is to transform ideas into digital reality through innovative solutions.
         </p>
