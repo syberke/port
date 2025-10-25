@@ -71,19 +71,19 @@ const Contact = () => {
     {
       icon: <Mail size={24} />,
       title: 'Email',
-      info: 'johndoe@example.com',
-      link: 'mailto:johndoe@example.com',
+      info: 'qiageng.berke31@smk.belajar.id',
+      link: 'qiageng.berke31@smk.belajar.id',
     },
     {
       icon: <Phone size={24} />,
       title: 'Phone',
-      info: '+1 (555) 123-4567',
-      link: 'tel:+15551234567',
+      info: '+6289506147763',
+      link: 'tel:+6289506147763',
     },
     {
       icon: <MapPin size={24} />,
       title: 'Location',
-      info: 'San Francisco, CA',
+      info: 'Bogor, Indonesia',
       link: null,
     },
   ];

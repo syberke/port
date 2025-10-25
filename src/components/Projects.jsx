@@ -41,60 +41,52 @@ const Projects = () => {
 
   const projects = [
     {
-      title: 'E-Commerce Platform',
+      title: 'Sesama Bazma x Pertamina',
       description:
-        'A full-featured online store with payment integration, inventory management, and real-time analytics.',
+        'A social and donation management platform developed for Bazma x Pertamina. This system streamlines donation tracking, volunteer registration, and program reporting with a responsive admin dashboard built using Laravel and MySQL.',
       image: 'https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tags: ['React', 'Node.js', 'MongoDB', 'Stripe'],
+      tags: ['Laravel', 'Node.js', 'MySQL'],
       github: 'https://github.com',
       live: 'https://example.com',
     },
     {
-      title: 'Task Management App',
+      title: 'Dormitory Attendance',
       description:
-        'Collaborative task manager with real-time updates, drag-and-drop interface, and team collaboration features.',
+        'A digital attendance system for dormitory management, allowing real-time check-ins, attendance history, and supervisor notifications. Built with React Native and Supabase for smooth cross-platform accessibility.',
       image: 'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tags: ['Next.js', 'PostgreSQL', 'Tailwind', 'WebSocket'],
+      tags: ['React Native', 'Cloudinary', 'Supabase'],
       github: 'https://github.com',
       live: 'https://example.com',
     },
     {
-      title: 'Social Media Dashboard',
+      title: 'IQRA',
       description:
-        'Analytics dashboard for social media management with data visualization and automated reporting.',
+        'An interactive Qur’an learning and memorization app designed for students, teachers, and parents. Key features include memorization tracking, teacher assessments, and parent monitoring. Built using React Native, Supabase, and Cloudinary.',
       image: 'https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tags: ['React', 'Chart.js', 'Express', 'REST API'],
+      tags: ['React Native', 'Cloudinary', 'Supabase'],
       github: 'https://github.com',
       live: 'https://example.com',
     },
     {
-      title: 'AI Content Generator',
+      title: 'Pertamina Anniversary',
       description:
-        'AI-powered content creation tool that generates blog posts, social media content, and marketing copy.',
+        'An internal event management system for Pertamina’s anniversary celebration. Features include digital invitations, RSVP tracking, and a shared photo gallery for employees. Developed with Laravel and MySQL to simplify event coordination.',
       image: 'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tags: ['Next.js', 'OpenAI', 'TypeScript', 'Prisma'],
+      tags: ['Laravel', 'MySQL'],
       github: 'https://github.com',
       live: 'https://example.com',
     },
     {
-      title: 'Fitness Tracker',
+      title: 'Exion',
       description:
-        'Mobile-first fitness tracking application with workout plans, progress tracking, and nutrition logging.',
+        'An extracurricular management application that helps schools organize student activities, training schedules, attendance, and achievements. Exion enables teachers to easily monitor and report student progress in extracurricular programs.',
       image: 'https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tags: ['React Native', 'Firebase', 'Redux', 'Charts'],
-      github: 'https://github.com',
-      live: 'https://example.com',
-    },
-    {
-      title: 'Real Estate Platform',
-      description:
-        'Property listing platform with advanced search filters, virtual tours, and booking management.',
-      image: 'https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tags: ['Vue.js', 'Node.js', 'MongoDB', 'Mapbox'],
+      tags: ['Next.js', 'Firebase', 'React', 'Cloudinary'],
       github: 'https://github.com',
       live: 'https://example.com',
     },
   ];
+
 
   return (
     <section id="projects" className="projects" ref={sectionRef}>

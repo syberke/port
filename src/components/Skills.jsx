@@ -53,11 +53,11 @@ const Skills = () => {
   }, []);
 
   const skills = [
-    { name: 'React / Next.js', percentage: 95 },
-    { name: 'JavaScript / TypeScript', percentage: 90 },
+    { name: 'React / Next.js', percentage: 80 },
+    { name: 'JavaScript / TypeScript', percentage: 80 },
     { name: 'Node.js / Express', percentage: 85 },
     { name: 'HTML / CSS / Tailwind', percentage: 95 },
-    { name: 'MongoDB / PostgreSQL', percentage: 80 },
+    { name: 'MYSQL / Supabase', percentage: 80 },
     { name: 'UI/UX Design', percentage: 85 },
     { name: 'Git / GitHub', percentage: 90 },
     { name: 'RESTful APIs', percentage: 88 },
@@ -66,15 +66,15 @@ const Skills = () => {
   const categories = [
     {
       title: 'Frontend',
-      items: ['React', 'Next.js', 'Vue.js', 'Tailwind CSS', 'GSAP', 'Redux'],
+      items: ['React', 'Next.js', 'Vue.js', 'Tailwind CSS', 'GSAP', 'React Native'],
     },
     {
       title: 'Backend',
-      items: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'REST APIs', 'GraphQL'],
+      items: ['Node.js', 'Express', 'Laravel', 'REST APIs'],
     },
     {
       title: 'Tools',
-      items: ['Git', 'Docker', 'Figma', 'VS Code', 'Postman', 'Webpack'],
+      items: ['Git',  'Figma', 'VS Code', 'Postman', 'Spline'],
     },
   ];
 

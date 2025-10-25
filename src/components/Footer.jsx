@@ -41,7 +41,7 @@ const Footer = () => {
             <h4 className="footer-title">Connect</h4>
             <div className="footer-social">
               <a
-                href="https://github.com"
+                href="https://github.com/syberke"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-social-link"
@@ -50,7 +50,7 @@ const Footer = () => {
                 <Github size={20} />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/qiageng-berke-jaisyurrohman-b79080333/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-social-link"
@@ -59,7 +59,7 @@ const Footer = () => {
                 <Linkedin size={20} />
               </a>
               <a
-                href="mailto:johndoe@example.com"
+                href="qiageng.berke31@smk.belajar.id"
                 className="footer-social-link"
                 aria-label="Email"
               >
